@@ -32,3 +32,4 @@ Visual Studio 2012 and later does not support XNA, _however_, it is possible to 
 
 You may now clone or download the project as a Zip, navigate to the solution file to open Bricklayer.
 
+If you want to run the server and client simutaniously, you must right click on "Solution "Bricklayer", "Properties", then go to "Common Properties > Startup Project". You may now choose "Multiple Startup Projects". Set the Server to start first, and the client to start second.
