@@ -20,3 +20,4 @@ We will add to this list over time, based on what we see, but here are a starter
 * Don't nest ternary operators, no one wants to see this: `int value = something ? 10 : whatever ? something : 5`
 * When working with large strings, or large numbers of them, use `StringBuilder` rather than `str + str`
 * Guide Unfinished, More coming soon.
+* Split long lines into multiple lines, we shouldn't have to scroll horizontally.
