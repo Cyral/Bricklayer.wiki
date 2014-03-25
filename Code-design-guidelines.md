@@ -8,7 +8,7 @@ Protip: In Visual Studio, Type 3 forward slashes `///`, before a method or class
 
 ***
 
-We will add to this list over time, based on what we see, but here are a few no-no's:
+We will add to this list over time, based on what we see, but here are a starters:
 
 * Adhere to the standard C# guidelines for naming:
      * Methods, constants, public variables and properties should be in PascalCase
