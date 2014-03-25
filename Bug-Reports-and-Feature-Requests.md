@@ -1,6 +1,6 @@
 If you find a bug in Bricklayer, recieve a crash log, or would like to see a feature implemented, you may create an issue for it on the [issues](https://github.com/Cyral/Bricklayer/issues) page.
 
-If you would like to fix the bug or add the feature yourself, you can create pull request for it while you work on it. This will allow us to track your progress and will prevent any last-minute issues that could have been fixed sooner.
+If you would like to fix the bug or add the feature yourself, you can create [pull request](https://github.com/Cyral/Bricklayer/wiki/Forking-and-Contributing-to-Bricklayer) for it while you work on it. This will allow us to track your progress and will prevent any last-minute issues that could have been fixed sooner.
 
 What makes a good issue/feature?
 
