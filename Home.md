@@ -5,6 +5,6 @@ Welcome to the Bricklayer wiki! This is the hub for any information you will nee
 * [Bug Reports / Feature Requests / Suggestions](https://github.com/Cyral/Bricklayer/wiki/Bug-Reports-and-Feature-Requests)
 * Contributing to Bricklayer (Tutorials)
    * [Forking the project and submitting changes](https://github.com/Cyral/Bricklayer/wiki/Forking-and-Contributing-to-Bricklayer)
-   * [Code design guidelines](https://github.com/Cyral/Bricklayer/wiki/Code-design-guidelines)
+   * [Code design guidelines](https://community.pyratron.com/viewtopic.php?f=6&t=14)
    * [How the file structure works](https://github.com/Cyral/Bricklayer/wiki/How-the-file-structure-is-organized)
    * Neoforce (UI) Tutorial - Coming Soon
